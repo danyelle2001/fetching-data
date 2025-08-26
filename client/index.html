@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>The Book Nook Library</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div class="header">
+  <h1>Welcome to the Library!</h1>
+  <p>Search through our collection, update your book, or remove a book from the library.</p>
+</div>
+
+<div class="buttons">
+  <button class="button" id="show-add">Add Book</button>
+  <button class="button" id="show-update">Update Book</button>
+  <button class="button" id="show-delete">Delete Book</button>
+  <button class="button" id="show-all">Display All Books</button>
+</div>
+  <div id="form-container">
+    <!-- Add Book Form -->
+    <form id="add-book-form">
+      <input name="title" placeholder="Title" required>
+      <input name="author" placeholder="Author" required>
+      <input name="copies" placeholder="Number of Copies" required>
+      <button class="button" type="submit">Add Book</button>
+    </form>
+
+    <!-- Update Book Form -->
+    <form id="update-book-form">
+      <input name="title" placeholder="Title to Update" required>
+      <input name="newTitle" placeholder="New Title">
+      <input name="newAuthor" placeholder="New Author">
+      <input name="copies" placeholder="Number of Copies">
+      <button class="button" type="submit">Update Book</button>
+    </form>
+
+    <!-- Delete Book Form -->
+    <form id="delete-book-form">
+      <input name="title" placeholder="Book Title to Delete" required>
+      <button class="button" type="submit">Delete Book</button>
+    </form>
+  </div>
+
+  <div id="book-list"></div>
+
+  <script src="client.js"></script>
+</body>
+</html>

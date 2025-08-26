@@ -1,0 +1,103 @@
+/* ===== Import Poppins ===== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* ===== Simple CSS Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+  background-color: #faeee7;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #33272a;
+}
+
+.header h1 {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* Buttons container */
+.buttons {
+  display: flex;
+  flex-direction: column; /* stack vertically */
+  gap: 15px;
+  margin-bottom: 30px;
+  width: 220px;
+}
+
+/* Buttons styling */
+.button {
+  padding: 12px 20px;
+  background-color: #ff8ba7;
+  color: #33272a;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 6px 6px #e27c95; /* neubrutalism drop shadow */
+  transition: all 0.2s ease;
+}
+
+.button:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 4px 4px #e27c95;
+}
+
+/* Forms */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: #fff1f3;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 6px 6px #e6c1c9;
+  margin-bottom: 20px;
+  width: 300px;
+}
+
+/* Form inputs */
+input {
+  padding: 10px;
+  border: 2px solid #ffb3c1;
+  border-radius: 6px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+}
+
+/* Book list */
+#book-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.book-item {
+  padding: 12px;
+  border-radius: 10px;
+  background-color: #fff1f3;
+  box-shadow: 6px 6px #e6c1c9;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.book-item:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 4px 4px #e6c1c9;
+}
